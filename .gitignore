@@ -1,0 +1,28 @@
+# Large preprocessed feature files
+*.npy
+
+# FASTA files (if too large)
+*.fa
+*.fasta
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

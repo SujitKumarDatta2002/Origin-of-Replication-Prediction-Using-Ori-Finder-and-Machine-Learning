@@ -226,6 +226,21 @@ biopython >= 1.79
 - **Google Colab:** Notebook compatible with Colab environment
 - **Ori-Finder:** Only needed if re-processing raw FASTA files (not required with preprocessed .npy files)
 
+### ⚠️ Large Files
+
+The following preprocessed feature files are **NOT included in the repository** due to GitHub file size limits:
+
+- `X_yeast_5mer.npy` (96.7 MB)
+- `X_coli_5mer.npy` (240 MB)
+- `X_human_5mer.npy`
+- `y_yeast.npy`, `y_coli.npy`, `y_human.npy`
+
+These files will be **automatically generated** when you run the notebook. Alternatively, you can:
+
+1. Download them from the original source
+2. Use Google Drive (notebook has Google Colab setup)
+3. Regenerate them by running cells 1-17 of the notebook
+
 ---
 
 ## 🏆 Key Findings
